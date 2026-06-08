@@ -1,0 +1,686 @@
+[gd_scene load_steps=28 format=2]
+
+[ext_resource path="res://fondoG2.jpg" type="Texture" id=1]
+[ext_resource path="res://Player3.gd" type="Script" id=2]
+[ext_resource path="res://skins/skin.svg" type="Texture" id=3]
+[ext_resource path="res://pixel-art-game-pixel-arcade-game-8-bit-landscape-png.png" type="Texture" id=4]
+[ext_resource path="res://atras.gd" type="Script" id=5]
+[ext_resource path="res://Picsart_26-05-13_01-14-14-048.png" type="Texture" id=6]
+[ext_resource path="res://Meta2.gd" type="Script" id=7]
+[ext_resource path="res://Meta5.gd" type="Script" id=8]
+[ext_resource path="res://pngtree-back-button-png-image_12352068.png" type="Texture" id=9]
+[ext_resource path="res://copia/1778973215380.jpg" type="Texture" id=10]
+[ext_resource path="res://Trofeos De Pixel Art Vectoriales PNG ,dibujos Trofeos De Pixel Art, Trofeo De Vector De Arte De Píxeles, Trofeo PNG y Vector para Descargar Gratis _ Pngtree Archivos/pngtree-pixel-art-trophies-vector-png-image_13598926_002.png" type="Texture" id=11]
+[ext_resource path="res://Meta8.gd" type="Script" id=12]
+[ext_resource path="res://Meta9.gd" type="Script" id=13]
+[ext_resource path="res://Meta17.gd" type="Script" id=14]
+[ext_resource path="res://Meta22.gd" type="Script" id=15]
+[ext_resource path="res://Meta23.gd" type="Script" id=16]
+[ext_resource path="res://Meta19.gd" type="Script" id=17]
+[ext_resource path="res://Meta15.gd" type="Script" id=18]
+[ext_resource path="res://64x64 textures (5).png" type="Texture" id=19]
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 14.2551, 0.909858 )
+
+[sub_resource type="RectangleShape2D" id=3]
+extents = Vector2( 761.356, 42.8852 )
+
+[sub_resource type="RectangleShape2D" id=4]
+extents = Vector2( 1006.93, 141.651 )
+
+[sub_resource type="RectangleShape2D" id=7]
+extents = Vector2( 1006.93, 141.651 )
+
+[sub_resource type="RectangleShape2D" id=8]
+extents = Vector2( 1006.93, 141.651 )
+
+[sub_resource type="RectangleShape2D" id=2]
+extents = Vector2( 2.5, 6.5 )
+
+[sub_resource type="RectangleShape2D" id=5]
+extents = Vector2( 14.9502, 6.99999 )
+
+[sub_resource type="RectangleShape2D" id=6]
+extents = Vector2( 18.2724, 7.5 )
+
+[node name="Node2D" type="Node2D"]
+
+[node name="fondo" type="Sprite" parent="."]
+position = Vector2( 1120, -47 )
+scale = Vector2( 7.00305, 8.80087 )
+texture = ExtResource( 1 )
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="Floor11" type="StaticBody2D" parent="."]
+modulate = Color( 0.960784, 0.0392157, 0.0392157, 1 )
+self_modulate = Color( 0.972549, 0.14902, 0.14902, 1 )
+show_behind_parent = true
+position = Vector2( 283, -617 )
+scale = Vector2( 2.56362, 3.84749 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor11"]
+modulate = Color( 0.188235, 0.0745098, 0.992157, 1 )
+self_modulate = Color( 0.229663, 0.0778885, 0.960938, 1 )
+position = Vector2( -100.249, 273.035 )
+scale = Vector2( 0.301, 1 )
+shape = SubResource( 1 )
+
+[node name="Sprite" type="Sprite" parent="Floor11"]
+position = Vector2( -100.249, 273.685 )
+scale = Vector2( 0.0125405, 0.0145708 )
+z_index = 1
+texture = ExtResource( 4 )
+
+[node name="pared" type="StaticBody2D" parent="."]
+modulate = Color( 0.960784, 0.0392157, 0.0392157, 1 )
+self_modulate = Color( 0.972549, 0.14902, 0.14902, 1 )
+show_behind_parent = true
+position = Vector2( 283, -617 )
+scale = Vector2( 2.56362, 3.84749 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pared"]
+modulate = Color( 0.188235, 0.0745098, 0.992157, 1 )
+self_modulate = Color( 0.229663, 0.0778885, 0.960938, 1 )
+position = Vector2( 113.706, 153.347 )
+scale = Vector2( 0.301, 1 )
+shape = SubResource( 3 )
+
+[node name="Sprite" type="Sprite" parent="pared"]
+position = Vector2( 73.7239, 135.673 )
+scale = Vector2( 0.540837, 0.106694 )
+z_index = 1
+texture = ExtResource( 10 )
+
+[node name="pared2" type="StaticBody2D" parent="."]
+modulate = Color( 0.960784, 0.0392157, 0.0392157, 1 )
+self_modulate = Color( 0.972549, 0.14902, 0.14902, 1 )
+show_behind_parent = true
+position = Vector2( 1660, -617 )
+scale = Vector2( 2.56362, 3.84749 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pared2"]
+modulate = Color( 0.188235, 0.0745098, 0.992157, 1 )
+self_modulate = Color( 0.229663, 0.0778885, 0.960938, 1 )
+position = Vector2( 39.7874, 252.113 )
+scale = Vector2( 0.301, 1 )
+shape = SubResource( 4 )
+
+[node name="Sprite" type="Sprite" parent="pared2"]
+position = Vector2( 39.5925, 251.073 )
+scale = Vector2( 0.605004, 0.346756 )
+z_index = 1
+texture = ExtResource( 10 )
+
+[node name="pared3" type="StaticBody2D" parent="."]
+modulate = Color( 0.960784, 0.0392157, 0.0392157, 1 )
+self_modulate = Color( 0.972549, 0.14902, 0.14902, 1 )
+show_behind_parent = true
+position = Vector2( 1664, 155 )
+scale = Vector2( 2.56362, 3.84749 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pared3"]
+modulate = Color( 0.188235, 0.0745098, 0.992157, 1 )
+self_modulate = Color( 0.229663, 0.0778885, 0.960938, 1 )
+position = Vector2( 39.7874, 252.113 )
+scale = Vector2( 0.301, 1 )
+shape = SubResource( 7 )
+
+[node name="Sprite" type="Sprite" parent="pared3"]
+position = Vector2( 39.5925, 251.073 )
+scale = Vector2( 0.605004, 0.346756 )
+z_index = 1
+texture = ExtResource( 10 )
+
+[node name="pared4" type="StaticBody2D" parent="."]
+modulate = Color( 0.960784, 0.0392157, 0.0392157, 1 )
+self_modulate = Color( 0.972549, 0.14902, 0.14902, 1 )
+show_behind_parent = true
+position = Vector2( 1664, 924 )
+scale = Vector2( 2.56362, 3.84749 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pared4"]
+modulate = Color( 0.188235, 0.0745098, 0.992157, 1 )
+self_modulate = Color( 0.229663, 0.0778885, 0.960938, 1 )
+position = Vector2( 39.7874, 252.113 )
+scale = Vector2( 0.301, 1 )
+shape = SubResource( 8 )
+
+[node name="Sprite" type="Sprite" parent="pared4"]
+position = Vector2( 39.5925, 251.073 )
+scale = Vector2( 0.605004, 0.346756 )
+z_index = 1
+texture = ExtResource( 10 )
+
+[node name="iu" type="CanvasLayer" parent="."]
+
+[node name="jump" type="TouchScreenButton" parent="iu"]
+position = Vector2( 350, 447 )
+scale = Vector2( 0.363441, 0.356989 )
+normal = ExtResource( 6 )
+action = "ui_accept"
+
+[node name="atras" type="TextureButton" parent="iu"]
+process_priority = 1
+show_behind_parent = true
+margin_left = 14.0
+margin_top = 10.0
+margin_right = 374.0
+margin_bottom = 370.0
+rect_scale = Vector2( 0.259, 0.224 )
+texture_normal = ExtResource( 9 )
+script = ExtResource( 5 )
+
+[node name="ReiniciarTexto" type="Label" parent="iu"]
+visible = false
+margin_left = 88.0
+margin_top = 109.0
+margin_right = 448.003
+margin_bottom = 140.32
+rect_scale = Vector2( 2.194, 4.083 )
+text = "Toca la pantalla para reiniciar"
+align = 1
+valign = 1
+
+[node name="Player3" type="KinematicBody2D" parent="."]
+position = Vector2( 407, 166 )
+script = ExtResource( 2 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player3"]
+position = Vector2( -378.5, 256.5 )
+shape = SubResource( 2 )
+
+[node name="Sprite" type="Sprite" parent="Player3"]
+position = Vector2( -378.348, 253.006 )
+scale = Vector2( -0.560474, 0.62463 )
+texture = ExtResource( 3 )
+
+[node name="Light2D" type="Light2D" parent="Player3"]
+position = Vector2( -381.19, 254.169 )
+scale = Vector2( 0.693422, 0.911518 )
+texture = ExtResource( 19 )
+energy = 0.8
+shadow_filter_smooth = 16.8
+
+[node name="Camera2D" type="Camera2D" parent="Player3"]
+position = Vector2( -239, 206 )
+current = true
+zoom = Vector2( 0.458, 0.415 )
+limit_top = -5555555
+smoothing_enabled = true
+
+[node name="Meta3" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 728, 272 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta3"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta26" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 891, 258 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta26"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta27" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 913, 169 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta27"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta4" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 298, 181 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta4"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta20" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 472, 195 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta20"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta16" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 219, -143 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta16"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta10" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 1011, 118 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta10"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta11" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 986, 239 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta11"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta12" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 993, 2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta12"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta14" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 877, -106 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta14"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta25" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 960, -150 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta25"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta13" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 813, 73 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta13"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta18" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 813, -21 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta18"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta28" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 912, -9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta28"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta6" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 368, -60 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta6"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta21" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 442, -133 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta21"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta7" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 644, 190 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta7"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta24" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 660, 101 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta24"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta2" type="Area2D" parent="."]
+visible = false
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 486, 96 )
+script = ExtResource( 7 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Meta2"]
+modulate = Color( 0.188235, 0.0745098, 0.992157, 1 )
+self_modulate = Color( 0.229663, 0.0778885, 0.960938, 1 )
+position = Vector2( -85.5, 279 )
+scale = Vector2( 0.301, 1 )
+shape = SubResource( 5 )
+
+[node name="Sprite" type="Sprite" parent="Meta2"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta17" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 328, 50 )
+script = ExtResource( 14 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Meta17"]
+modulate = Color( 0.188235, 0.0745098, 0.992157, 1 )
+self_modulate = Color( 0.229663, 0.0778885, 0.960938, 1 )
+position = Vector2( -85.5, 279 )
+scale = Vector2( 0.301, 1 )
+shape = SubResource( 5 )
+
+[node name="Sprite" type="Sprite" parent="Meta17"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta19" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 813, 194 )
+script = ExtResource( 17 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Meta19"]
+modulate = Color( 0.188235, 0.0745098, 0.992157, 1 )
+self_modulate = Color( 0.229663, 0.0778885, 0.960938, 1 )
+position = Vector2( -85.5, 279 )
+scale = Vector2( 0.301, 1 )
+shape = SubResource( 5 )
+
+[node name="Sprite" type="Sprite" parent="Meta19"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta8" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 665, 1 )
+script = ExtResource( 12 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Meta8"]
+modulate = Color( 0.188235, 0.0745098, 0.992157, 1 )
+self_modulate = Color( 0.229663, 0.0778885, 0.960938, 1 )
+position = Vector2( -85.5, 279 )
+scale = Vector2( 0.301, 1 )
+shape = SubResource( 5 )
+
+[node name="Sprite" type="Sprite" parent="Meta8"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta22" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 512, 70 )
+script = ExtResource( 15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Meta22"]
+modulate = Color( 0.188235, 0.0745098, 0.992157, 1 )
+self_modulate = Color( 0.229663, 0.0778885, 0.960938, 1 )
+position = Vector2( -85.5, 279 )
+scale = Vector2( 0.301, 1 )
+shape = SubResource( 5 )
+
+[node name="Sprite" type="Sprite" parent="Meta22"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta9" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 686, -130 )
+script = ExtResource( 13 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Meta9"]
+modulate = Color( 0.188235, 0.0745098, 0.992157, 1 )
+self_modulate = Color( 0.229663, 0.0778885, 0.960938, 1 )
+position = Vector2( -85.5, 279 )
+scale = Vector2( 0.301, 1 )
+shape = SubResource( 5 )
+
+[node name="Sprite" type="Sprite" parent="Meta9"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta23" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 814, -163 )
+script = ExtResource( 16 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Meta23"]
+modulate = Color( 0.188235, 0.0745098, 0.992157, 1 )
+self_modulate = Color( 0.229663, 0.0778885, 0.960938, 1 )
+position = Vector2( -85.5, 279 )
+scale = Vector2( 0.301, 1 )
+shape = SubResource( 5 )
+
+[node name="Sprite" type="Sprite" parent="Meta23"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta15" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 521, -65 )
+script = ExtResource( 18 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Meta15"]
+modulate = Color( 0.188235, 0.0745098, 0.992157, 1 )
+self_modulate = Color( 0.229663, 0.0778885, 0.960938, 1 )
+position = Vector2( -85.5, 279 )
+scale = Vector2( 0.301, 1 )
+shape = SubResource( 5 )
+
+[node name="Sprite" type="Sprite" parent="Meta15"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[node name="Meta5" type="Area2D" parent="."]
+self_modulate = Color( 0.976471, 0.858824, 0.0235294, 1 )
+show_behind_parent = true
+position = Vector2( 912, 80 )
+script = ExtResource( 8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Meta5"]
+modulate = Color( 0.188235, 0.0745098, 0.992157, 1 )
+self_modulate = Color( 0.229663, 0.0778885, 0.960938, 1 )
+position = Vector2( -84.5, 278.5 )
+scale = Vector2( 0.301, 1 )
+shape = SubResource( 6 )
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="Sprite" type="Sprite" parent="Meta5"]
+position = Vector2( -85, 279 )
+scale = Vector2( 0.0636393, 0.0520078 )
+z_index = 1
+texture = ExtResource( 11 )
+
+[connection signal="pressed" from="iu/atras" to="iu/atras" method="_on_atras_pressed"]
+[connection signal="body_entered" from="Meta2" to="Meta2" method="_on_Meta2_body_entered"]
+[connection signal="body_entered" from="Meta17" to="Meta17" method="_on_Meta17_body_entered"]
+[connection signal="body_entered" from="Meta19" to="Meta19" method="_on_Meta19_body_entered"]
+[connection signal="body_entered" from="Meta8" to="Meta8" method="_on_Meta8_body_entered"]
+[connection signal="body_entered" from="Meta22" to="Meta22" method="_on_Meta22_body_entered"]
+[connection signal="body_entered" from="Meta9" to="Meta9" method="_on_Meta9_body_entered"]
+[connection signal="body_entered" from="Meta23" to="Meta23" method="_on_Meta23_body_entered"]
+[connection signal="body_entered" from="Meta15" to="Meta15" method="_on_Meta15_body_entered"]
+[connection signal="body_entered" from="Meta5" to="Meta5" method="_on_Meta5_body_entered"]

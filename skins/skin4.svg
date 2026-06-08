@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -0.5 32 32" shape-rendering="crispEdges">
+  <metadata>Personaje Llama - Naranja + Amarillo (efecto fuego)</metadata>
+  
+  <!-- Cuerpo en degradado de llama: naranja en el centro, amarillo en los bordes -->
+  <!-- Centro (naranja intenso) -->
+  <path stroke="#FF6600" d="M16 7h7M15 8h7M14 9h8M13 10h8M12 11h9M12 12h9M11 13h10M11 14h3M16 14h5M11 15h2M15 15h6M11 16h10M11 17h10M11 18h10M11 19h10M11 20h10M11 21h3M15 21h6M11 22h1M15 22h6M13 23h8M11 24h10M11 25h10M11 26h10M11 27h10M11 28h10M11 29h10M12 30h9M13 31h8"/>
+  
+  <!-- Bordes y puntas en amarillo (efecto llama) -->
+  <path stroke="#FFD700" d="M24 1h2M23 2h2M21 3h3M20 4h4M18 5h5M17 6h6"/>
+  
+  <!-- Más amarillo en laterales (como llamas que se elevan) -->
+  <path stroke="#FFCC00" d="M11 13h1M10 14h1M10 15h1M10 16h1M10 17h1M10 18h1M10 19h1M10 20h1M10 21h1M10 22h1M10 23h1M11 24h1"/>
+  <path stroke="#FFCC00" d="M21 13h1M22 14h1M22 15h1M22 16h1M22 17h1M22 18h1M22 19h1M22 20h1M21 21h1"/>
+  
+  <!-- Parte superior como llamas (amarillo más claro) -->
+  <path stroke="#FFEB3B" d="M22 5h1M21 6h1M20 7h1"/>
+  
+  <!-- Detalles originales en blanco (intactos) -->
+  <path stroke="#ffffff" d="M14 14h2M13 15h2M14 21h1M12 22h3M11 23h2"/>
+</svg>

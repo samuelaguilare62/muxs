@@ -1,0 +1,35 @@
+[remap]
+
+importer="texture"
+type="StreamTexture"
+path="res://.import/pngtree-pixel-art-trophies-vector-png-image_13598926.png-35a2d195e7916c55b25da7c0e7cc0dfd.stex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://Trofeos De Pixel Art Vectoriales PNG ,dibujos Trofeos De Pixel Art, Trofeo De Vector De Arte De Píxeles, Trofeo PNG y Vector para Descargar Gratis _ Pngtree Archivos/pngtree-pixel-art-trophies-vector-png-image_13598926.png"
+dest_files=[ "res://.import/pngtree-pixel-art-trophies-vector-png-image_13598926.png-35a2d195e7916c55b25da7c0e7cc0dfd.stex" ]
+
+[params]
+
+compress/mode=0
+compress/lossy_quality=0.7
+compress/hdr_mode=0
+compress/bptc_ldr=0
+compress/normal_map=0
+flags/repeat=0
+flags/filter=true
+flags/mipmaps=false
+flags/anisotropic=false
+flags/srgb=2
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/HDR_as_SRGB=false
+process/invert_color=false
+process/normal_map_invert_y=false
+stream=false
+size_limit=0
+detect_3d=true
+svg/scale=1.0
