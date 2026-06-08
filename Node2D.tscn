@@ -15,7 +15,7 @@
 [ext_resource path="res://spawner.gd" type="Script" id=13]
 [ext_resource path="res://Picsart_26-05-14_19-40-25-202.png" type="Texture" id=14]
 [ext_resource path="res://DobleSalto.gd" type="Script" id=15]
-[ext_resource path="res://Trofeos De Pixel Art Vectoriales PNG ,dibujos Trofeos De Pixel Art, Trofeo De Vector De Arte De Píxeles, Trofeo PNG y Vector para Descargar Gratis _ Pngtree Archivos/pngtree-pixel-art-trophies-vector-png-image_13598926_002.png" type="Texture" id=16]
+[ext_resource path="res://pngtree-pixel-art-trophies-vector-png-image_13598926_002.png" type="Texture" id=16]
 [ext_resource path="res://Flormala.gd" type="Script" id=17]
 [ext_resource path="res://Meta.gd" type="Script" id=18]
 [ext_resource path="res://pixel-art-game-pixel-arcade-game-8-bit-landscape-png.png" type="Texture" id=19]

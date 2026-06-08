@@ -71,7 +71,7 @@ config={
 
 config/name="muxs"
 run/main_scene="res://MainMenu.tscn"
-boot_splash/image="res://1774922875909.jpg"
+boot_splash/image="res://1774922875909.png"
 boot_splash/bg_color=Color( 0.984314, 0.976471, 0.976471, 1 )
 config/icon="res://1778973215380.jpg"
 config/custom_version="0.7.1"

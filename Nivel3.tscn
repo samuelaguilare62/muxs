@@ -10,7 +10,7 @@
 [ext_resource path="res://Meta5.gd" type="Script" id=8]
 [ext_resource path="res://pngtree-back-button-png-image_12352068.png" type="Texture" id=9]
 [ext_resource path="res://copia/1778973215380.jpg" type="Texture" id=10]
-[ext_resource path="res://Trofeos De Pixel Art Vectoriales PNG ,dibujos Trofeos De Pixel Art, Trofeo De Vector De Arte De Píxeles, Trofeo PNG y Vector para Descargar Gratis _ Pngtree Archivos/pngtree-pixel-art-trophies-vector-png-image_13598926_002.png" type="Texture" id=11]
+[ext_resource path="res://pngtree-pixel-art-trophies-vector-png-image_13598926_002.png" type="Texture" id=11]
 [ext_resource path="res://Meta8.gd" type="Script" id=12]
 [ext_resource path="res://Meta9.gd" type="Script" id=13]
 [ext_resource path="res://Meta17.gd" type="Script" id=14]
@@ -19,6 +19,8 @@
 [ext_resource path="res://Meta19.gd" type="Script" id=17]
 [ext_resource path="res://Meta15.gd" type="Script" id=18]
 [ext_resource path="res://64x64 textures (5).png" type="Texture" id=19]
+[ext_resource path="res://Picsart_26-05-13_01-09-10-884.png" type="Texture" id=20]
+[ext_resource path="res://Picsart_26-05-13_01-10-20-588.png" type="Texture" id=21]
 
 [sub_resource type="RectangleShape2D" id=1]
 extents = Vector2( 14.2551, 0.909858 )
@@ -165,9 +167,22 @@ texture = ExtResource( 10 )
 
 [node name="iu" type="CanvasLayer" parent="."]
 
+[node name="left" type="TouchScreenButton" parent="iu"]
+position = Vector2( 21, 495 )
+scale = Vector2( 0.0304524, 0.0243389 )
+z_index = -1
+normal = ExtResource( 20 )
+action = "ui_left"
+
+[node name="right" type="TouchScreenButton" parent="iu"]
+position = Vector2( 124, 495 )
+scale = Vector2( 0.033704, 0.0298777 )
+normal = ExtResource( 21 )
+action = "ui_right"
+
 [node name="jump" type="TouchScreenButton" parent="iu"]
-position = Vector2( 350, 447 )
-scale = Vector2( 0.363441, 0.356989 )
+position = Vector2( 850, 430 )
+scale = Vector2( 0.36129, 0.412903 )
 normal = ExtResource( 6 )
 action = "ui_accept"
 
