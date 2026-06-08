@@ -561,7 +561,7 @@ z_index = 1
 texture = ExtResource( 8 )
 
 [node name="iu" type="CanvasLayer" parent="."]
-visible = false
+visible = true
 
 [node name="left" type="TouchScreenButton" parent="iu"]
 position = Vector2( 21, 495 )

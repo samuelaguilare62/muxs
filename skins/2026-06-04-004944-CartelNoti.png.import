@@ -2,15 +2,17 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/2026-06-04-004944-CartelNoti.png-528b82e802f402181f35aa6822f3dd83.stex"
+path.s3tc="res://.import/2026-06-04-004944-CartelNoti.png-528b82e802f402181f35aa6822f3dd83.s3tc.stex"
+path.etc2="res://.import/2026-06-04-004944-CartelNoti.png-528b82e802f402181f35aa6822f3dd83.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://skins/2026-06-04-004944-CartelNoti.png"
-dest_files=[ "res://.import/2026-06-04-004944-CartelNoti.png-528b82e802f402181f35aa6822f3dd83.stex" ]
+dest_files=[ "res://.import/2026-06-04-004944-CartelNoti.png-528b82e802f402181f35aa6822f3dd83.s3tc.stex", "res://.import/2026-06-04-004944-CartelNoti.png-528b82e802f402181f35aa6822f3dd83.etc2.stex" ]
 
 [params]
 

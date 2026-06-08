@@ -12,7 +12,9 @@ var skins = [
 	preload("res://skins/untitled.svg"),
 	preload("res://skins/skin2.svg"),
 	preload("res://skins/skin3.svg"),
-	preload("res://skins/skin4.svg")
+	preload("res://skins/skin4.svg"),
+	preload("res://skins/skin5.svg"),
+	preload("res://skins/skin6.svg")
 ]
 
 onready var restart_text = get_node("../iu/ReiniciarTexto")

@@ -14,17 +14,12 @@ var carpetas = [
 ]
 
 func _ready():
-
-	var _permisos = OS.request_permissions()
-
 	randomize()
-
-	# Esperar un poco para que cargue el menu
-	yield(get_tree().create_timer(1.0), "timeout")
-
-	cargar_canciones()
-
 	player.connect("finished", self, "_cuando_termina")
+	
+	# Don't load songs automatically on Android to prevent crash
+	if OS.get_name() != "Android":
+		cargar_canciones()
 
 func cargar_canciones():
 
@@ -109,6 +104,10 @@ func reproducir_aleatoria():
 	print("Reproduciendo: ", cancion_actual)
 
 func activar_musica():
+	if canciones.size() == 0:
+		if OS.get_name() == "Android":
+			var _permisos = OS.request_permissions()
+		cargar_canciones()
 
 	if canciones.size() == 0:
 		return

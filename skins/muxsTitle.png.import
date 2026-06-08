@@ -2,15 +2,17 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/muxsTitle.png-6338058ab534c239bde76ae4e1a8a5ee.stex"
+path.s3tc="res://.import/muxsTitle.png-6338058ab534c239bde76ae4e1a8a5ee.s3tc.stex"
+path.etc2="res://.import/muxsTitle.png-6338058ab534c239bde76ae4e1a8a5ee.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://skins/muxsTitle.png"
-dest_files=[ "res://.import/muxsTitle.png-6338058ab534c239bde76ae4e1a8a5ee.stex" ]
+dest_files=[ "res://.import/muxsTitle.png-6338058ab534c239bde76ae4e1a8a5ee.s3tc.stex", "res://.import/muxsTitle.png-6338058ab534c239bde76ae4e1a8a5ee.etc2.stex" ]
 
 [params]
 

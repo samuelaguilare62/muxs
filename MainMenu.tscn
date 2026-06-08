@@ -80,6 +80,7 @@ expand = true
 stretch_mode = 1
 
 [node name="Light2D" type="Light2D" parent="TextureRect2"]
+visible = false
 position = Vector2( 550.82, 223 )
 scale = Vector2( 17.5888, 6.06445 )
 texture = ExtResource( 6 )

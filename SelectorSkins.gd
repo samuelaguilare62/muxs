@@ -57,4 +57,7 @@ func mostrar_notificacion(nombre, textura):
 
 func cambiar_escena():
 	yield(get_tree().create_timer(0.2), "timeout")
-	get_tree().change_scene(Global.nivel_actual)
+	if Global.nivel_actual != null and Global.nivel_actual != "":
+		get_tree().change_scene(Global.nivel_actual)
+	else:
+		get_tree().change_scene("res://Node2D.tscn")
